@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 本地密钥与运行数据
+API keys.txt
+captures/
+workspace/
+.streamlit/
+*.cache
+
+# 记忆文件含真实对话，不提交
+memory/*
+!memory/README.md
